@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bếp Việt - Trang Chủ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Coiny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/giaodien.css">
+    <link rel="stylesheet" href="trangchu/trangchu.css">
+    
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">
+            <button class="nut-hamburger" onclick="moMenu()">☰</button>
+            <a href="trangchu.html">
+                <h1><span>Bếp</span> Việt</h1>
+            </a>
+        </div>
+        <ul class="menu">
+            <li><a href="trangchu.html">Trang chủ</a></li>
+            <li><a href="gioithieu/gioithieu.html">Giới thiệu</a></li>
+            <li><a href="menumonan/menu.html">Menu</a></li>
+            <li><a href="uudai/uudai.html">Ưu đãi</a></li>
+            <li><a href="lienhe/lienhe.html">Liên hệ CSKH</a></li>
+        </ul>
+        <div class="uibenphai">
+            <div class="thanhtimkiem">
+                <input type="text" placeholder="Tìm kiếm..." class="otimkiem" id="otimkiem">
+                <button class="nuttimkiem">Tìm</button>
+                <div class="goiy-timkiem" id="goiy-timkiem"></div>
+            </div>
+            <!-- Hiện khi chưa đăng nhập -->
+            <div class="nutdndk" id="nutdndk">
+                <button class="nutdangnhap" onclick="window.location.href='dangnhap/dangnhap.html'">Đăng nhập</button>
+                <button class="nutdangky" onclick="window.location.href='dangky/dangky.html'">Đăng ký</button>
+            </div>
+            <!-- Hiện khi đã đăng nhập -->
+            <a href="trangcanhan/trangcanhan.html" class="icon-taikhoan" id="icon-taikhoan">
+                <div class="avatar" id="avatar-chu">?</div>
+                <span class="ten-hienthi" id="ten-hienthi"></span>
+                
+            </a>
+
+        </div>
+    </nav>
+
+    <!-- BANNER -->
+    <div class="banner">
+        <img class="anhbanner" src="anh/banner.png" alt="Banner Bếp Việt">
+    </div>
+
+    <div class="danhmuc">
+        <h2 class="tieudetren">Danh mục món ăn</h2>
+        <div class="duongketren"></div>
+        <div class="danhsach-luachon">
+            <button class="luachon active" onclick="locMonAn('tatca', this)"> Tất Cả</button>
+            <button class="luachon" onclick="locMonAn('com', this)"> Cơm</button>
+            <button class="luachon" onclick="locMonAn('bun', this)"> Bún/Phở</button>
+            <button class="luachon" onclick="locMonAn('nuocuong', this)"> Nước uống</button>
+            <button class="luachon" onclick="locMonAn('anvat', this)"> Đồ ăn vặt</button>
+            <button class="luachon" onclick="locMonAn('annanh', this)"> Đồ ăn nhanh</button>
+        <div class="duongke"></div>
+        </div>
+    </div>
+    <h2 class="tieude">Món ăn đề xuất hôm nay</h2>
+    <!-- SẢN PHẨM ĐỀ XUẤT -->
+    <div class="sanpham" id="sanpham">
+        <div class="luoi-sanpham" id="luoi-sanpham"></div>
+    </div>
+
+    <!-- POPUP YÊU CẦU ĐĂNG NHẬP -->
+    <div class="overlay" id="overlay" onclick="dongPopup()"></div>
+    <div class="popup-dangnhap" id="popup-dangnhap">
+        <h3>Vui lòng đăng nhập</h3>
+        <p>Bạn cần đăng nhập để xem thông tin và đặt món ăn!</p>
+        <div class="popup-nut">
+            <button onclick="window.location.href='dangnhap/dangnhap.html'" class="nut-popup-dn">Đăng nhập</button>
+            <button onclick="dongPopup()" class="nut-popup-huy">Hủy</button>
+        </div>
+    </div>
+        <footer>
+        <strong>Bếp Việt</strong>
+        <p>📍 Đại học Hạ Long, Quảng Ninh &nbsp;|&nbsp; 📞 123 123 123</p>
+        <p>© 2025 Bếp Việt – Hương vị quê hương</p>
+    </footer>
+    <div class="toast-wrapper" id="toast-wrapper"></div>
+    <script src="trangchu/trangchu.js"></script>
+    <script src="js/thongbao.js"></script>
+</body>
+</html>

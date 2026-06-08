@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bếp Việt - Giỏ Hàng</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Coiny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/giaodien.css">
+    <link rel="stylesheet" href="giohang.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <a href="../trangchu.html"><h1><span>Bếp</span> Việt</h1></a>
+        </div>
+        <a href="../trangchu.html" class="nut-quaylai">← Tiếp tục mua</a>
+    </nav>
+
+    <div class="trang-giohang">
+        <h2 class="tieude-trang"> Giỏ hàng của bạn</h2>
+        <div id="danh-sach-gio"></div>
+        <div class="tong-tien" id="tong-tien" style="display:none">
+            <div class="hang-tong">
+                <span>Tổng cộng:</span>
+                <span class="so-tong" id="so-tong">0đ</span>
+            </div>
+            <button class="nut-thanhtoan" onclick="thanhToan()"> Thanh toán</button>
+        </div>
+    </div>
+
+    <script src="giohang.js"></script>
+    <script src="../js/thongbao.js"></script>
+</body>
+</html>

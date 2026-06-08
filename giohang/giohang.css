@@ -1,0 +1,106 @@
+.nut-quaylai {
+    text-decoration: none;
+    color: var(--mau-do);
+    font-size: 1rem;
+    font-family: 'Coiny', sans-serif;
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    border: 1px solid var(--mau-do);
+    transition: 0.2s;
+}
+.nut-quaylai:hover { background: var(--mau-do); color: white; }
+
+.trang-giohang {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+.tieude-trang {
+    font-size: 1.8rem;
+    color: var(--mau-chu);
+    margin-bottom: 1.5rem;
+}
+.the-gio {
+    background: white;
+    border-radius: 16px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.gio-info { 
+    flex: 1;
+}
+.gio-ten { 
+    font-weight: 700; font-size: 1rem; color: var(--mau-chu); 
+}
+.gio-gia { 
+    color: var(--mau-do); font-size: 0.95rem; 
+}
+.gio-soluong {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.nut-sl {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+.nut-sl:hover { background: var(--mau-cam); color: white; border-color: var(--mau-cam); }
+.nut-xoa {
+    background: #FEE2E2;
+    color: var(--mau-do);
+    border: none;
+    border-radius: 8px;
+    padding: 0.4rem 0.8rem;
+    cursor: pointer;
+    font-family: 'Coiny', sans-serif;
+    transition: 0.2s;
+}
+.nut-xoa:hover { background: var(--mau-do); color: white; }
+.trong-gio {
+    text-align: center;
+    padding: 4rem;
+    color: #aaa;
+    font-size: 1.1rem;
+}
+.tong-tien {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+.hang-tong {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    color: var(--mau-chu);
+}
+.so-tong { font-size: 1.5rem; font-weight: 700; color: var(--mau-do); }
+.nut-thanhtoan {
+    width: 100%;
+    padding: 0.9rem;
+    background: var(--mau-do);
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.1rem;
+    font-family: 'Coiny', sans-serif;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.nut-thanhtoan:hover { background: var(--mau-cam); }

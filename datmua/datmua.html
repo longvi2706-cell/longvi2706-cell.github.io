@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bếp Việt - Đặt Mua</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Coiny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/giaodien.css">
+    <link rel="stylesheet" href="datmua.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <a href="../trangchu.html"><h1><span>Bếp</span> Việt</h1></a>
+        </div>
+        <a href="../trangchu.html" class="nut-quaylai">← Quay lại</a>
+    </nav>
+
+    <div class="trang-datmua">
+        <div class="khoi-hinhanh">
+            <div class="hinh-lon">
+    <img id="hinh-lon" src="" alt="">
+    </div>
+        </div>
+        <div class="khoi-thongtin">
+            <h2 id="ten-mon">Đang tải...</h2>
+            <div class="tag-loai" id="tag-loai"></div>
+            <p class="mo-ta" id="mo-ta"></p>
+            <div class="nguoi-ban">
+                <span id="nguoi-ban"></span>
+            </div>
+            <div class="gia-lon" id="gia-lon"></div>
+            <div class="nhom-nut">
+                <button class="nut-giohang" onclick="themGioHangVaQuay()"> Thêm vào giỏ hàng</button>
+                <button class="nut-datmua" onclick="datMuaNgay()"> Đặt mua ngay</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="datmua.js"></script>
+    <script src="../js/thongbao.js"></script>
+</body>
+</html>

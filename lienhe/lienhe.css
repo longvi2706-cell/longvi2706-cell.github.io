@@ -1,0 +1,215 @@
+/* ===== TRANG LIÊN HỆ ===== */
+.trang-lienhe {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2.5rem 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    min-height: calc(100vh - 130px);
+    align-items: start;
+}
+
+@media (max-width: 768px) {
+    .trang-lienhe { grid-template-columns: 1fr; padding: 1.5rem; }
+}
+
+/* ===== TIÊU ĐỀ KHU ===== */
+.tieu-de-khu {
+    padding-left: 100px;
+    font-size: 1.5rem;
+    color: var(--mau-do);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #FADBD8;
+}
+
+/* ===== KHỐI THÔNG TIN ===== */
+.khoi-thongtin {
+    background: var(--mau-trang);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 4px 16px rgba(192,57,43,0.10);
+}
+
+.hang-tt {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #FFF0E8;
+}
+.hang-tt:last-child { border-bottom: none; }
+
+.icon-tt {
+    font-size: 1.6rem;
+    flex-shrink: 0;
+    width: 40px;
+    text-align: center;
+}
+.nhan-tt {
+    font-size: 0.8rem;
+    color: #aaa;
+    margin-bottom: 0.2rem;
+}
+.gia-tri-tt {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--mau-chu);
+}
+
+/* ===== KHỐI FORM ===== */
+.khoi-form {
+    background: var(--mau-trang);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 4px 16px rgba(192,57,43,0.10);
+}
+
+.mo-ta-form {
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.nhom-o { margin-bottom: 1.1rem; }
+.nhom-o label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--mau-chu);
+    margin-bottom: 0.4rem;
+}
+.nhom-o input,
+.nhom-o textarea {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 1.5px solid #eee;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-family: 'Coiny', sans-serif;
+    color: var(--mau-chu);
+    transition: border-color 0.2s;
+    background: var(--mau-nen);
+}
+.nhom-o textarea {
+    height: 130px;
+    resize: vertical;
+}
+.nhom-o input:focus,
+.nhom-o textarea:focus {
+    outline: none;
+    border-color: var(--mau-cam);
+    background: var(--mau-trang);
+}
+
+.nut-gui {
+    width: 100%;
+    padding: 0.85rem;
+    background: linear-gradient(135deg, var(--mau-do), var(--mau-cam));
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.1rem;
+    font-family: 'Coiny', sans-serif;
+    cursor: pointer;
+    transition: 0.25s;
+    letter-spacing: 0.5px;
+    margin-top: 0.5rem;
+}
+.nut-gui:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(192,57,43,0.3);
+}
+
+/* ===== POPUP CẢM ƠN ===== */
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 2000;
+}
+.overlay.hien { display: block; }
+
+.popup-camOn {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--mau-trang);
+    border-radius: 24px;
+    padding: 2.5rem 2rem;
+    z-index: 2001;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+    animation: popIn 0.3s ease;
+}
+.popup-camOn.hien { display: block; }
+
+@keyframes popIn {
+    from { transform: translate(-50%, -50%) scale(0.8); opacity: 0; }
+    to   { transform: translate(-50%, -50%) scale(1);   opacity: 1; }
+}
+
+.icon-camOn { font-size: 3rem; margin-bottom: 0.8rem; }
+.popup-camOn h3 {
+    font-family: 'Great Vibes', cursive;
+    color: var(--mau-do);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+.popup-camOn p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+.nut-dong {
+    padding: 0.65rem 2rem;
+    background: var(--mau-do);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Coiny', sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.nut-dong:hover { background: var(--mau-cam); }
+
+/* ===== NAVBAR ACTIVE ===== */
+.menu a.active {
+    background-color: var(--mau-do);
+    color: var(--mau-trang);
+}
+/* ===== ANIMATION CUỘN TRANG ===== */
+.an-hien {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.an-hien.hien {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ===== FOOTER ===== */
+footer {
+    background: var(--mau-chu);
+    color: #d4a090;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+footer strong {
+    font-family: 'Great Vibes', cursive;
+    color: var(--mau-cam);
+    font-size: 1.3rem;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+footer p { opacity: 0.8; margin-top: 0.2rem; }

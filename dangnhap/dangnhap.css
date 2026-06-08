@@ -1,0 +1,81 @@
+/* ===== TRANG FORM ===== */
+.trang-form {
+    min-height: calc(100vh - 65px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #FFF9F5, #FADBD8);
+    padding: 2rem;
+}
+.tieude
+{ 
+    text-align: center;
+}
+.hop-form {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 32px rgba(192,57,43,0.15);
+}
+.hop-form h2 {
+    font-family: 'Great Vibes', cursive;
+    color: var(--mau-do);
+    font-size: 2.5rem;
+    margin-bottom: 0.3rem;
+}
+.hop-form p {
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+.nhom-o {
+    margin-bottom: 1.2rem;
+}
+.nhom-o label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--mau-chu);
+    margin-bottom: 0.4rem;
+}
+.nhom-o input {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 1.5px solid #eee;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-family: 'Coiny', sans-serif;
+    transition: border-color 0.3s;
+}
+.nhom-o input:focus {
+    outline: none;
+    border-color: var(--mau-cam);
+}
+.nut-chinh {
+    width: 100%;
+    padding: 0.8rem;
+    background: var(--mau-do);
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 1.1rem;
+    font-family: 'Coiny', sans-serif;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 0.5rem;
+}
+.nut-chinh:hover { background: var(--mau-cam); }
+.chuyen-trang {
+    text-align: center;
+    margin-top: 1.2rem;
+    font-size: 0.9rem;
+    color: #888;
+}
+.chuyen-trang a {
+    color: var(--mau-do);
+    text-decoration: none;
+    font-weight: 600;
+}
+.chuyen-trang a:hover { text-decoration: underline; }

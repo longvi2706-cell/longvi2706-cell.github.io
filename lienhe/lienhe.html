@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bếp Việt - Liên Hệ CSKH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Coiny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/giaodien.css">
+    <link rel="stylesheet" href="lienhe.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <a href="../trangchu.html"><h1><span>Bếp</span> Việt</h1></a>
+        </div>
+        <ul class="menu">
+            <li><a href="../trangchu.html">Trang chủ</a></li>
+            <li><a href="../gioithieu/gioithieu.html">Giới thiệu</a></li>
+            <li><a href="../menumonan/menu.html">Menu</a></li>
+            <li><a href="../uudai/uudai.html">Ưu đãi</a></li>
+            <li><a href="lienhe.html" class="active">Liên hệ CSKH</a></li>
+        </ul>
+        <div class="uibenphai">
+            <div class="nutdndk" id="nutdndk">
+                <button class="nutdangnhap" onclick="location.href='../dangnhap/dangnhap.html'">Đăng nhập</button>
+                <button class="nutdangky" onclick="location.href='../dangky/dangky.html'">Đăng ký</button>
+            </div>
+            <a href="../trangcanhan/trangcanhan.html" class="icon-taikhoan" id="icon-taikhoan">
+                <div class="avatar" id="avatar-chu">?</div>
+                <span class="ten-hienthi" id="ten-hienthi"></span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="trang-lienhe">
+
+        <!-- Thông tin quán -->
+        <div class="khoi-thongtin">
+            <h2 class="tieu-de-khu"> Thông tin liên hệ</h2>
+            <div class="hang-tt">
+                <span class="icon-tt">📍</span>
+                <div>
+                    <div class="nhan-tt">Địa chỉ</div>
+                    <div class="gia-tri-tt">Đại học Hạ Long, Quảng Ninh</div>
+                </div>
+            </div>
+            <div class="hang-tt">
+                <span class="icon-tt">📞</span>
+                <div>
+                    <div class="nhan-tt">Hotline</div>
+                    <div class="gia-tri-tt">123 123 123</div>
+                </div>
+            </div>
+            <div class="hang-tt">
+                <span class="icon-tt">🕐</span>
+                <div>
+                    <div class="nhan-tt">Giờ mở cửa</div>
+                    <div class="gia-tri-tt">06:00 – 22:00 (Tất cả các ngày)</div>
+                </div>
+            </div>
+            <div class="hang-tt">
+                <span class="icon-tt">📧</span>
+                <div>
+                    <div class="nhan-tt">Email</div>
+                    <div class="gia-tri-tt">bepviet@gmail.com</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form phản ánh -->
+        <div class="khoi-form">
+            <h2 class="tieu-de-khu"> Gửi ý kiến phản ánh</h2>
+            <p class="mo-ta-form">Chúng tôi luôn lắng nghe mọi ý kiến để cải thiện dịch vụ tốt hơn!</p>
+
+            <div class="nhom-o">
+                <label for="ten-kh">Họ và tên</label>
+                <input type="text" id="ten-kh" placeholder="Nhập tên của bạn...">
+            </div>
+            <div class="nhom-o">
+                <label for="email-kh">Email</label>
+                <input type="email" id="email-kh" placeholder="Nhập email của bạn...">
+            </div>
+            <div class="nhom-o">
+                <label for="y-kien">Ý kiến phản ánh</label>
+                <textarea id="y-kien" placeholder="Nhập ý kiến, góp ý hoặc khiếu nại của bạn..."></textarea>
+            </div>
+
+            <button class="nut-gui" onclick="guiPhanAnh()"> Gửi phản ánh</button>
+        </div>
+
+    </div>
+
+    <!-- Popup cảm ơn -->
+    <div class="overlay" id="overlay"></div>
+    <div class="popup-camOn" id="popup-camOn">
+        <div class="icon-camOn"></div>
+        <h3>Cảm ơn bạn!</h3>
+        <p>Chúng tôi đã nhận được ý kiến của bạn.<br>Bếp Việt sẽ cố gắng cải thiện dịch vụ ngày càng tốt hơn!</p>
+        <button class="nut-dong" onclick="dongPopup()">Đóng</button>
+    </div>
+
+    <footer>
+        <strong>Bếp Việt</strong>
+        <p>📍 Đại học Hạ Long, Quảng Ninh &nbsp;|&nbsp; 📞 123 123 123</p>
+        <p>© 2025 Bếp Việt – Hương vị quê hương</p>
+    </footer>
+
+    <script src="lienhe.js"></script>
+    <script src="../js/thongbao.js"></script>
+</body>
+</html>

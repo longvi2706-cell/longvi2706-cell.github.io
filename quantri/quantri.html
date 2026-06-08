@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bếp Việt - Quản Trị</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Coiny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/giaodien.css">
+    <link rel="stylesheet" href="quantri.css">
+</head>
+<body>
+
+<!-- MÀNG HÌNH ĐĂNG NHẬP ADMIN -->
+<div class="man-hinh-dangnhap" id="man-hinh-dangnhap">
+    <div class="hop-dangnhap-admin">
+        <h2>Trang Quản Trị</h2>
+        <p>Chỉ dành cho quản trị viên</p>
+        <div class="nhom-o">
+            <label>Mật khẩu quản trị</label>
+            <input type="password" id="mk-admin" placeholder="Nhập mật khẩu..." onkeydown="if(event.key==='Enter') kiemTraAdmin()">
+        </div>
+        <button class="nut-dangnhap-admin" onclick="kiemTraAdmin()"> Đăng nhập</button>
+        <a href="../trangchu.html" class="ve-trangchu">← Về trang chủ</a>
+    </div>
+</div>
+
+<!-- TRANG QUẢN TRỊ CHÍNH -->
+<div class="quantri-chinh" id="quantri-chinh" style="display:none">
+
+    <div class="admin-header">
+        <div class="admin-header-left">
+            <span class="admin-logo-text"> Bếp Việt</span>
+            <span class="admin-nhan">Trang Quản Trị</span>
+        </div>
+        <button class="nut-thoat-admin" onclick="thoatAdmin()"> Thoát</button>
+    </div>
+
+    <!-- TABS ADMIN -->
+    <div class="admin-tabs">
+        <button class="admin-tab active" onclick="doiTabAdmin('pheduyet', this)"> Phê duyệt nạp tiền</button>
+        <button class="admin-tab" onclick="doiTabAdmin('taikhoan', this)"> Quản lý tài khoản</button>
+        <button class="admin-tab" onclick="doiTabAdmin('giaodich', this)"> Lịch sử giao dịch</button>
+        <button class="admin-tab" onclick="doiTabAdmin('giaohang', this)"> Lịch sử giao hàng</button>
+        <button class="admin-tab" onclick="doiTabAdmin('phananh', this)">💬 Phản ánh khách hàng <span class="badge-phananh" id="badge-phananh"></span></button>
+    </div>
+
+    <div class="admin-content">
+
+        <!-- PHÊ DUYỆT NẠP TIỀN -->
+        <div class="admin-panel" id="admin-pheduyet">
+            <h3 class="admin-tieu-de"> Yêu cầu nạp tiền chờ phê duyệt</h3>
+            <div id="ds-yeucau-nap"></div>
+        </div>
+
+        <!-- QUẢN LÝ TÀI KHOẢN -->
+        <div class="admin-panel" id="admin-taikhoan" style="display:none">
+            <h3 class="admin-tieu-de"> Danh sách tài khoản</h3>
+            <div class="admin-search">
+                <input type="text" id="tim-taikhoan" placeholder="Tìm theo tên hoặc mã KS..." oninput="hienDSTaiKhoan()">
+            </div>
+            <div id="ds-taikhoan"></div>
+        </div>
+
+        <!-- LỊCH SỬ GIAO DỊCH -->
+        <div class="admin-panel" id="admin-giaodich" style="display:none">
+            <h3 class="admin-tieu-de"> Lịch sử giao dịch toàn hệ thống</h3>
+            <div id="ds-giaodich-admin"></div>
+        </div>
+
+        <!-- LỊCH SỬ GIAO HÀNG -->
+        <div class="admin-panel" id="admin-giaohang" style="display:none">
+            <h3 class="admin-tieu-de"> Lịch sử giao hàng toàn hệ thống</h3>
+            <div id="ds-giaohang-admin"></div>
+        </div>
+        <!-- PHẢN ÁNH KHÁCH HÀNG -->
+        <div class="admin-panel" id="admin-phananh" style="display:none">
+            <h3 class="admin-tieu-de">💬 Phản ánh từ khách hàng</h3>
+            <div id="ds-phananh"></div>
+        </div>
+    </div>
+</div>
+
+<script src="quantri.js"></script>
+</body>
+</html>

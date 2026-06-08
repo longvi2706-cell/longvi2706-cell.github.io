@@ -1,0 +1,102 @@
+.nut-quaylai {
+    text-decoration: none;
+    color: var(--mau-do);
+    font-size: 1rem;
+    font-family: 'Coiny', sans-serif;
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    border: 1px solid var(--mau-do);
+    transition: 0.2s;
+}
+.nut-quaylai:hover { background: var(--mau-do); color: white; }
+
+.trang-datmua {
+    display: flex;
+    gap: 3rem;
+    padding: 3rem 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    min-height: calc(100vh - 65px);
+    align-items: center;
+}
+.khoi-hinhanh {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hinh-lon {
+    width: 100%;
+    max-width: 380px;
+    height: 380px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(192,57,43,0.15);
+}
+
+.hinh-lon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.khoi-thongtin { flex: 1; }
+.khoi-thongtin h2 {
+    font-size: 2rem;
+    color: var(--mau-chu);
+    margin-bottom: 0.5rem;
+}
+.tag-loai {
+    display: inline-block;
+    background: #FEE2E2;
+    color: var(--mau-do);
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+.mo-ta {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+.nguoi-ban {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+.gia-lon {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--mau-do);
+    margin-bottom: 1.5rem;
+}
+.nhom-nut { display: flex; gap: 1rem; }
+.nut-giohang {
+    padding: 0.8rem 1.5rem;
+    background: white;
+    border: 2px solid var(--mau-cam);
+    color: var(--mau-cam);
+    border-radius: 14px;
+    font-size: 1rem;
+    font-family: 'Coiny', sans-serif;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.nut-giohang:hover { background: var(--mau-cam); color: white; }
+.nut-datmua {
+    padding: 0.8rem 1.5rem;
+    background: var(--mau-do);
+    border: none;
+    color: white;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-family: 'Coiny', sans-serif;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.nut-datmua:hover { background: var(--mau-cam); }

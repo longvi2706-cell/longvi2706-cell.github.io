@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bếp Việt - Trang Cá Nhân</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Coiny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/giaodien.css">
+    <link rel="stylesheet" href="trangcanhan.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo"><a href="../trangchu.html"><h1><span>Bếp</span> Việt</h1></a></div>
+    <ul class="menu">
+        <li><a href="../trangchu.html">Trang chủ</a></li>
+        <li><a href="../menumonan/menu.html">Menu</a></li>
+        <li><a href="../uudai/uudai.html">Ưu đãi</a></li>
+        <li><a href="../lienhe/lienhe.html">Liên hệ CSKH</a></li>
+    </ul>
+    <div class="uibenphai">
+        <a href="../trangchu.html" class="nut-quaylai">← Trang chủ</a>
+    </div>
+</nav>
+
+<!-- PHẦN HEADER PROFILE -->
+<div class="profile-header">
+    <div class="avatar-lon" id="avatar-lon">?</div>
+    <div class="profile-info">
+        <h2 id="ten-hienthi">Đang tải...</h2>
+        <div class="ma-ks" id="ma-ks">KS------</div>
+        <div class="profile-sodu"> Số dư: <span id="so-du-header">0đ</span></div>
+    </div>
+</div>
+
+<!-- TABS ĐIỀU HƯỚNG -->
+<div class="tabs-wrapper">
+    <div class="tabs">
+        <button class="tab active" onclick="doiTab('giohang',this)"> Giỏ hàng</button>
+        <button class="tab" onclick="doiTab('vitien',this)"> Ví tiền</button>
+        <button class="tab" onclick="doiTab('thongtin',this)"> Thông tin</button>
+        <button class="tab" onclick="doiTab('lichsumuahang',this)"> Lịch sử mua hàng</button>
+        <button class="tab" onclick="doiTab('giaohang',this)"> Giao hàng</button>
+        <button class="tab" onclick="doiTab('lichsugiaohang',this)"> Lịch sử giao hàng</button>
+        <button class="tab tab-thoat" onclick="dangXuat()"> Đăng xuất</button>
+    </div>
+</div>
+
+<!-- NỘI DUNG TABS -->
+<div class="tab-content">
+
+    <!-- GIỎ HÀNG -->
+    <div class="tab-panel" id="tab-giohang">
+        <h3 class="tieu-de-panel"> Giỏ hàng của bạn</h3>
+        <div id="danh-sach-gio"></div>
+        <div class="tong-tien" id="tong-tien" style="display:none">
+            <div class="hang-tong">
+                <span>Tổng cộng:</span>
+                <span class="so-tong" id="so-tong">0đ</span>
+            </div>
+            <button class="nut-thanhtoan" onclick="thanhToan()"> Thanh toán</button>
+        </div>
+    </div>
+
+    <!-- VÍ TIỀN -->
+    <div class="tab-panel" id="tab-vitien" style="display:none">
+        <h3 class="tieu-de-panel"> Ví tiền</h3>
+        <div class="the-vi">
+            <div class="vi-nhan">Số dư hiện tại</div>
+            <div class="vi-sodu" id="vi-sodu">0đ</div>
+        </div>
+        <div class="nap-tien-khu">
+            <h4> Nạp tiền qua QR</h4>
+            <div class="nhom-o">
+                <label>Số tiền muốn nạp (VNĐ)</label>
+                <input type="number" id="so-nap" placeholder="Nhập số tiền...">
+            </div>
+            <button class="nut-xem-qr" onclick="hienQR()">Xem mã QR để nạp tiền</button>
+        </div>
+        <!-- Popup QR -->
+        <div class="popup-qr" id="popup-qr" style="display:none">
+            <div class="qr-box">
+                <h4> Quét mã QR để nạp tiền</h4>
+                <div class="qr-hinh">
+                    <!-- Long tự thêm ảnh QR vào đây -->
+                    <div class="qr-placeholder"><img src="../anh/anhqr.jpg" alt="QR Code"></div>
+                </div>
+                <div class="qr-huongdan">
+                    <p> Nội dung chuyển khoản:</p>
+                    <div class="qr-noidung" id="qr-noidung">KS------</div>
+                    <p class="qr-sotien"> Số tiền: <strong id="qr-sotien-hienthi">0đ</strong></p>
+                </div>
+                <button class="nut-dagui" onclick="guiYeuCauNap()"> Tôi đã chuyển khoản</button>
+                <button class="nut-huy-qr" onclick="dongQR()">Hủy</button>
+            </div>
+        </div>
+        <!-- Trạng thái chờ duyệt -->
+        <div class="cho-duyet" id="cho-duyet" style="display:none">
+            <div class="cho-duyet-icon">⏳</div>
+            <div class="cho-duyet-text">Đang chờ phê duyệt...</div>
+            <div class="cho-duyet-mo-ta">Admin sẽ xác nhận và cộng tiền vào ví của bạn sớm nhất có thể!</div>
+        </div>
+        <!-- Lịch sử nạp tiền -->
+        <div class="lich-su-nap">
+            <h4> Lịch sử nạp tiền</h4>
+            <div id="ds-lich-su-nap"></div>
+        </div>
+    </div>
+
+    <!-- THÔNG TIN CÁ NHÂN -->
+    <div class="tab-panel" id="tab-thongtin" style="display:none">
+        <h3 class="tieu-de-panel"> Thông tin cá nhân</h3>
+        <div class="form-thongtin">
+            <div class="nhom-o">
+                <label>Mã tài khoản</label>
+                <input type="text" id="hien-maks" readonly class="input-readonly">
+            </div>
+            <div class="nhom-o">
+                <label>Email</label>
+                <input type="text" id="hien-email" readonly class="input-readonly">
+            </div>
+            <div class="nhom-o">
+                <label>Số điện thoại</label>
+                <input type="text" id="hien-sdt" readonly class="input-readonly">
+            </div>
+            <div class="nhom-o">
+                <label>Tên người dùng <span class="co-the-sua">(có thể thay đổi)</span></label>
+                <input type="text" id="sua-ten" placeholder="Nhập tên mới...">
+            </div>
+            <div class="nhom-o">
+                <label>Mật khẩu mới <span class="co-the-sua">(để trống nếu không đổi)</span></label>
+                <input type="password" id="sua-matkhau" placeholder="Nhập mật khẩu mới...">
+            </div>
+            <div class="nhom-o">
+                <label>Địa chỉ giao hàng <span class="co-the-sua">(có thể thay đổi)</span></label>
+                <input type="text" id="sua-diachi" placeholder="Nhập địa chỉ...">
+            </div>
+            <button class="nut-luu" onclick="luuThongTin()"> Lưu thay đổi</button>
+        </div>
+    </div>
+
+    <!-- LỊCH SỬ MUA HÀNG -->
+    <div class="tab-panel" id="tab-lichsumuahang" style="display:none">
+        <h3 class="tieu-de-panel"> Lịch sử mua hàng</h3>
+        <div id="ds-lichsu-mua"></div>
+    </div>
+
+    <!-- GIAO HÀNG -->
+    <div class="tab-panel" id="tab-giaohang" style="display:none">
+        <h3 class="tieu-de-panel"> Đơn hàng đang giao</h3>
+        <div id="ds-dang-giao"></div>
+    </div>
+
+    <!-- LỊCH SỬ GIAO HÀNG -->
+    <div class="tab-panel" id="tab-lichsugiaohang" style="display:none">
+        <h3 class="tieu-de-panel"> Lịch sử nhận hàng</h3>
+        <div id="ds-da-nhan"></div>
+    </div>
+
+</div>
+
+<footer>
+    <strong>Bếp Việt</strong>
+    <p>📍 Đại học Hạ Long, Quảng Ninh &nbsp;|&nbsp; 📞 123 123 123</p>
+    <p>© 2025 Bếp Việt – Hương vị quê hương</p>
+</footer>
+
+<script src="trangcanhan.js"></script>
+<script src="../js/thongbao.js"></script>
+</body>
+</html>

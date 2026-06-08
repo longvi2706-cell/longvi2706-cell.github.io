@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bếp Việt - Đăng Nhập</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Coiny&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/giaodien.css">
+    <link rel="stylesheet" href="dangnhap.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <a href="../trangchu.html">
+                <h1><span>Bếp</span> Việt</h1>
+            </a>
+        </div>
+    </nav>
+
+    <div class="trang-form">
+        <div class="hop-form">
+            <h2 class="tieude">Đăng nhập</h2>
+
+
+            <div class="nhom-o">
+                <label>Tên đăng nhập</label>
+                <input type="text" id="tendangnhap" placeholder="Nhập tên đăng nhập...">
+            </div>
+            <div class="nhom-o">
+                <label>Mật khẩu</label>
+                <input type="password" id="matkhau" placeholder="Nhập mật khẩu...">
+            </div>
+
+            <button class="nut-chinh" onclick="dangNhap()">Đăng nhập</button>
+            <p class="chuyen-trang">Chưa có tài khoản? <a href="../dangky/dangky.html">Đăng ký ngay</a></p>
+        </div>
+    </div>
+
+    <script src="../js/thongbao.js"></script>
+    <script src="dangnhap.js"></script>
+</body>
+</html>

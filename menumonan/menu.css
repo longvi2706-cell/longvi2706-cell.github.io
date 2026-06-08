@@ -1,0 +1,228 @@
+.banner {
+    position: relative;
+    text-align: center;
+    top: -18px;
+}
+.anhbanner
+{
+    width: 100%;
+    max-width: 100%;
+    margin-top: 1rem;
+}
+
+/* ===== DANH MỤC ===== */
+.danhmuc {
+    padding: 1.5rem 2rem;
+    margin: 1rem 0;
+}
+.tieudetren {
+    text-align: center; 
+    margin-bottom: 1rem;
+    font-size: 3rem;
+}
+.tieude {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--mau-chu);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+.duongketren
+{
+    width: 100%;
+    height: 3px;
+    background-color: var(--mau-cam);
+    margin: 1rem 0;
+}
+.duongke
+{
+    width: 100%;
+    height: 3px;
+    background-color: var(--mau-cam);
+    margin: 1rem 0;
+}
+.danhsach-luachon {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.luachon {
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: 'Coiny', sans-serif;
+    background-color: var(--mau-trang);
+    border: 2px solid #eee;
+    border-radius: 12px;
+    padding: 0.8rem 1.5rem;
+    box-shadow: 0 2px 4px var(--mau-bong);
+    transition: 0.3s ease;
+}
+.luachon:hover {
+    background-color: #FEE2E2;
+    border-color: var(--mau-cam);
+}
+.luachon.active {
+    background-color: var(--mau-do);
+    color: var(--mau-trang);
+    border-color: var(--mau-do);
+}
+
+/* ===== LƯỚI SẢN PHẨM ===== */
+.sanpham {
+    padding: 1rem 2rem 3rem;
+}
+.luoi-sanpham {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+.the-monan {
+    background: var(--mau-trang);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--mau-bong);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.the-monan:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(192,57,43,0.2);
+}
+.the-monan .hinh {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    background: #FDE8D8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+}
+.the-monan .hinh img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.the-monan .thongtin {
+    padding: 0.8rem 1rem;
+}
+.the-monan .ten {
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+    color: var(--mau-chu);
+}
+.the-monan .loai {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 0.5rem;
+}
+.the-monan .cuoi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.the-monan .gia {
+    color: var(--mau-do);
+    font-weight: 700;
+    font-size: 1rem;
+}
+.the-monan .nut-them {
+    background: var(--mau-cam);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.the-monan .nut-them:hover { background: var(--mau-do); }
+
+/* ===== POPUP ĐĂNG NHẬP ===== */
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 2000;
+}
+.overlay.hien { display: block; }
+.popup-dangnhap {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--mau-trang);
+    border-radius: 20px;
+    padding: 2rem;
+    z-index: 2001;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+.popup-dangnhap.hien { display: block; }
+.popup-dangnhap h3 {
+    color: var(--mau-do);
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+.popup-dangnhap p {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+.popup-nut { display: flex; gap: 1rem; justify-content: center; }
+.nut-popup-dn {
+    padding: 0.6rem 1.5rem;
+    background: var(--mau-do);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Coiny', sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.nut-popup-dn:hover { background: var(--mau-cam); }
+.nut-popup-huy {
+    padding: 0.6rem 1.5rem;
+    background: #eee;
+    color: #555;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Coiny', sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+}
+/* ===== ANIMATION CUỘN TRANG ===== */
+.an-hien {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.an-hien.hien {
+    opacity: 1;
+    transform: translateY(0);
+}
+footer {
+    background: var(--mau-chu);
+    color: #d4a090;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+footer strong {
+    font-family: 'Great Vibes', cursive;
+    color: var(--mau-cam);
+    font-size: 1.3rem;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+footer p { opacity: 0.8; margin-top: 0.2rem; }
